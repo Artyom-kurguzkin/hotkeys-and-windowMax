@@ -21,6 +21,6 @@ rules:
     - Each task that adds logic includes its unit test in the same task
 x-rtm:
   statuses:
-    [Backlog, Planned, In Progress, Blocked, In Review, Completed]
+    [Backlog, Planning, In Progress, Blocked, In Review, Completed]
   features:
     - window-manager

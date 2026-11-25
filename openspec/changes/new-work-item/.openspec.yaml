@@ -4,7 +4,7 @@ created: 2026-10-31
 x-rtm:
   id: 12
   title: sticky key popup
-  status: Planned
+  status: Planning
   priority: high
   contributors: [Artyom-kurguzkin]
   label: bug
